@@ -13,7 +13,7 @@ tmi("oauth:$myToken") {
 TmiK relies only on KotlinX **Coroutines** and **Ktor** *(client-websockets)*
 
 ## Features:
-1. [TMI builder & Scopes]()
+1. [TMI builder & Scopes](https://github.com/wooodenleg/TmiK/wiki/TMI-builder-&-Scopes)
 2. [TwitchMessage & Listeners]()
 2. [Filters]()
 3. [Container & Plugins]()
