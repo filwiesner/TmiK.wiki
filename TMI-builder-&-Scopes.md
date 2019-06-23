@@ -12,7 +12,7 @@ The `MainScope` can be constructed via this builder function
 tmi(token = "oauth:f00-8ar", username = "BotTob", secure = true, context = Dispatchers.OI) { //MainScope }
 ```
 **token** *(requiered)* - this token identifies user that will be used to connect to Twitch IRC. You can get your token [here](https://twitchapps.com/tmi/)  
-**username** *(optional)* - In [documentation]() described as *"...your Twitch username (login name) in lowercase"* but it does not matter which username you will use (except one case) so this is **optional** parameter.  
+**username** *(optional - defaults to `"blank"`)* - In [documentation]() described as *"...your Twitch username (login name) in lowercase"* but it does not matter which username you will use (except one case) so this is **optional** parameter.  
 **secure** *(optional - defaults to `true`)* - If true **WSS** *(**W**eb **S**ocket **S**ecure)* protocol is used. Otherwise **WS** *(unencrypted)* protocol is used.  
 **context** *(optional - defaults to Distaptchers.Default)* - `CoroutineContext` that will be used for IRC communication and handling `Flows` of `TwitchMessages`  
 **block** *(requiered)* - body of the bulder where you will have access to `MainScope`  
