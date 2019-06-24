@@ -1,5 +1,5 @@
 ## IRC (Internet Relay Chat)
-In the background *TmiK* communitaces with twitch using Websockets (as a *internet protocol*) and modified version of IRC (as a *language* of sorts). If you want to know more about Twitch messaging, visit their [documentation](https://dev.twitch.tv/docs/irc/guide/). For ilistration a message received from Twitch IRC may look like this: `@login=ronni;target-msg-id=abc-123-def :tmi.twitch.tv CLEARMSG #dallas :HeyGuys`
+In the background *TmiK* communitaces with twitch using Websockets (as a *internet protocol*) and modified version of IRC (as a *language* of sorts). If you want to know more about Twitch messaging, visit their [documentation](https://dev.twitch.tv/docs/irc/guide/). For ilustration a message received from Twitch IRC may look like this: `@login=ronni;target-msg-id=abc-123-def :tmi.twitch.tv CLEARMSG #dallas :HeyGuys`
 ## TMI Builder (Twitch Messaging Interface)
 ### Scopes
 TmiK uses DSL (Domain Specific Language) to make creating hierarchy of listeners easy. This hierarchy is composed using **scopes**. Each scope has the ability to transform *messages* going both down (received messages) and up (sent messages).
