@@ -8,7 +8,7 @@ channel("MyAwesomeChannel") {
   // We can use 'chanel' property to access name of channel in this context
 }
 ```
-Inside `ChannelScope` you will only get messages that have something to do with this channel (that means that you won't be anle to listen to some messages).  
+Inside `ChannelScope` you will only get messages that have something to do with this channel (that means that you won't be able to listen to some messages).  
 In addition to filtering you will be able to use helper functions that are specific for `ChannelScope`. For example when you `sendMessage()` you don't have to specify the channel. You can just send the message (like this `sendMessage("message")`) and the chanel will be inserted based on current context.
 ### User
 `UserScope` is basically the same as `ChannelScope` but for users. You can use the default builder inside any *scope* like this:  
