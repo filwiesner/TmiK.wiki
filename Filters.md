@@ -1,7 +1,7 @@
 ## Basic filters
 **TmiK** provides few basich filters which will **filter** incoming **messages** in given **scope**.
 ### Channel
-The first scope you will probably use is `ChannelScope`. It's used to encapsulate logic gor given Twitch channel. You can use the default builder inside any *scope* like this:  
+The first scope you will probably use is `ChannelScope`. It's used to encapsulate logic for given Twitch channel. You can use the default builder inside any *scope* like this:  
 ```kotlin
 channel("MyAwesomeChannel") {
   // Now we are inside ChannelScope
