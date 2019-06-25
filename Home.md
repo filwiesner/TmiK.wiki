@@ -14,6 +14,6 @@ TmiK relies only on KotlinX **Coroutines** and **Ktor** *(client-websockets)*
 
 ## Features:
 1. [TMI builder & Scopes](https://github.com/wooodenleg/TmiK/wiki/TMI-builder-&-Scopes)
-2. [TwitchMessage & Listeners]() *TODO*
+2. [TwitchMessage & Listeners](https://github.com/wooodenleg/TmiK/wiki/Twitch-messages-and-Listeners)
 2. [Filters](https://github.com/wooodenleg/TmiK/wiki/Filters)
 3. [Container & Plugins]() *TODO*
