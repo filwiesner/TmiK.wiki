@@ -12,6 +12,20 @@ tmi("oauth:$myToken") {
 ### Dependencies
 TmiK relies only on KotlinX **Coroutines** and **Ktor** *(client-websockets)*
 
+## Installation
+You can download this library from bintray
+```groovy
+repositories {
+    maven { url "https://dl.bintray.com/wooodenleg/maven" }
+}
+
+dependencies {
+    implementation "com.tmik:TmiK-jvm:$tmikVersion" // For Kotlin/JVM
+    // OR
+    implementation "com.tmik:TmiK-js:$tmikVersion" // For Kotlin/JS
+}
+```
+
 ## Features:
 1. [TMI builder & Scopes](https://github.com/wooodenleg/TmiK/wiki/TMI-builder-&-Scopes)
 2. [TwitchMessage & Listeners](https://github.com/wooodenleg/TmiK/wiki/Twitch-messages-and-Listeners)
