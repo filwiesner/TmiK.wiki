@@ -10,7 +10,10 @@ tmi("oauth:$myToken") {
 ```
   
 ### Dependencies
-TmiK relies only on KotlinX **Coroutines** and **Ktor** *(client-websockets)*
+TmiK relies only on: 
+- [KotlinX **Coroutines**](https://kotlinlang.org/docs/reference/coroutines-overview.html)
+- [OkHttp](https://square.github.io/okhttp/) for JVM implementation of WebSockets
+- [ws](https://www.npmjs.com/package/ws) for JS implementation of WebSockets
 
 ## Installation
 You can download this library from bintray
