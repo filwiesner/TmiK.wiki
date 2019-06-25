@@ -1,6 +1,6 @@
 ### Commands
-For each Twitch command (you can see all of them in Twitch [documentation](https://dev.twitch.tv/docs/irc/commands/)) there is `TwitchCommand` class. Every command means different thing and holds different data but every `TwitchCommand` lets you see the `RawMessage` so you don't have to depend on `TwitchCommand` implementation and can look through the data on your own.
-> `TwitchCommand` is sealed class. That means that all classes that inherit from it are declared in the same file. Because of this you can use `when` as a statement without need to add `else` branch (exhaustive `when` statement)
+For each Twitch command (you can see all of them in Twitch [documentation](https://dev.twitch.tv/docs/irc/commands/)) there is `TwitchMessage` class. Every command means different thing and holds different data but every `TwitchMessage` lets you see the `RawMessage` so you don't have to depend on `TwitchMessage` implementation and can look through the data on your own.
+> `TwitchMessage` is sealed class. That means that all classes that inherit from it are declared in the same file. Because of this you can use `when` as a statement without need to add `else` branch (exhaustive `when` statement)
 
 ### Listeners
 `MainScope` provides you `Flow` of all messages. ( Flows are cold streams of data based on Coroutines. For more information see [Kotlin documentation](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/)).  
