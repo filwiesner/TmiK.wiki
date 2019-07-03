@@ -42,7 +42,7 @@ filter {
 ```
 
 ### Filter user state scope
-This scope works jut like normal filter with one exception. From start it lets through only messages that are tied to `UserState` (messages that implement `UserStateRelated` interface - `UserStateMessage`, `TextMessage` and `UserNoticeMessage`). That means that you can filter based directly on user information.
+This scope works jut like normal filter with one exception. From start it lets through only messages that are tied to `UserState` (messages that implement `UserStateRelated` interface - `UserStateMessage`, `TextMessage` and `UserNoticeMessage`). That means that you can filter messages using user information.
 ```kotlin
 filterUserState {
   // Lets through only messages from users that are not moderator
