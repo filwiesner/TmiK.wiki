@@ -23,9 +23,9 @@ repositories {
 }
 
 dependencies {
-    implementation "com.tmik:TmiK-jvm:$tmikVersion" // For Kotlin/JVM
+    implementation "com.tmik:TmiK-jvm:$tmikVersion" // For JVM
     // OR
-    implementation "com.tmik:TmiK-js:$tmikVersion" // For Kotlin/JS
+    implementation "com.tmik:TmiK-js:$tmikVersion" // For JS
 }
 ```
 
