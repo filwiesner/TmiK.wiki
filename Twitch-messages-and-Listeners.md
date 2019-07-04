@@ -1,5 +1,5 @@
-### Commands
-For each Twitch command (you can see all of them in Twitch [documentation](https://dev.twitch.tv/docs/irc/commands/)) there is `TwitchMessage` class. Every command means different thing and holds different data but every `TwitchMessage` lets you see the `RawMessage` so you don't have to depend on `TwitchMessage` implementation and can look through the data on your own.
+### Events
+For each Twitch event (you can see all of them in Twitch [documentation](https://dev.twitch.tv/docs/irc/commands/)) there is `TwitchMessage` class. Every event means different thing and holds different data but every `TwitchMessage` lets you see the `RawMessage` so you don't have to depend on `TwitchMessage` implementation and can look through the data on your own.
 > `TwitchMessage` is sealed class. That means that all classes that inherit from it are declared in the same file. Because of this you can use `when` as a statement without need to add `else` branch (exhaustive `when` statement)
 
 ### Listeners
