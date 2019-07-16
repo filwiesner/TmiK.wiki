@@ -4,7 +4,7 @@
 TmiK is multiplatfrom Twitch messaging library written in Kotlin. Create **simple** and easy to read hierarchy of **filters** and **listeners**. You can start with just few lines of code:
 ```kotlin
 tmi("oauth:$myToken") {
-  onConnected { join("$myChannel") }
+  onConnected { join("my_channel") }
   onMessage { 
     // Respond to channel from where the message came
     sendMessage("Nice to see you @${message.displayName} !") 
