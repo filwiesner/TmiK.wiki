@@ -9,3 +9,6 @@ To listen to all messages at once use `getTwitchFlow()` in any scope to receive 
 > `collect()` is suspending function that will suspend current thread until there are no messages left to listen to
 
 You may not receice all messages in certain scopes. For example in `channel` scope you will not receive `GlobalUserState` because it has nothing to do with specified channel. Because of this you won't have access to certain helper functions in certain scopes.
+
+### Context
+Most of messages have it's own context in which you can react to them. For example `onMessage { }` has `UserContext` which means we can just write `timeout()` to timeout the user or `sendMessage()` without specifying the channel to send message to channel the message came from.
