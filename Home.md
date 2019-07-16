@@ -5,7 +5,10 @@ TmiK is multiplatfrom Twitch messaging library written in Kotlin. Create **simpl
 ```kotlin
 tmi("oauth:$myToken") {
   onConnected { join("$myChannel") }
-  onMessage { sendMessage(it.channel, "Nice to see you @${it.displayName} !") }
+  onMessage { 
+    // Respond to channel from where the message came
+    sendMessage("Nice to see you @${message.displayName} !") 
+  }
 }
 ```
   
