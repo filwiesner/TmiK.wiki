@@ -9,7 +9,8 @@ class HelloScope(
   // Implementation
 }
 ```
-Here we see that each scope needs to know its parent and have [`coroutineContext`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.coroutines/-coroutine-context/). The parent is used for chaining scopes where each element in the chain can alter messages going through it.
+Here we see that each scope needs to know its parent and have [`coroutineContext`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.coroutines/-coroutine-context/). The parent is used for chaining scopes where each element in the chain can alter messages going through it.  
+By inheriting from `GlobalContextScope` we gain access to all listener helper functions.
 ### Override methods
 ```kotlin
 override fun getTwitchFlow(): Flow<TwitchMessage> {
