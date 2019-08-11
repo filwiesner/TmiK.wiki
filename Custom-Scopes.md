@@ -1,5 +1,5 @@
 ## Creating custom Scope
-If you need some custom behaviour or you just want to understand how *TmiK* works you can create you own Scope. Each scope must inherit from abstract class `TwitchScope` or other **context scopes**. Context scopes (Global, Channel, User, UserState - ContextScope) give you access to listener helper functions (e.g. `onUserJoin` or `onRoomState`) relevant for given scope. Lets look at how is [ChannelScope implemented](https://github.com/wooodenleg/TmiK/blob/master/src/commonMain/kotlin/com/ktmi/tmi/dsl/builder/scopes/ChannelScope.kt).
+If you need some custom behaviour or you just want to understand how *TmiK* works you can create you own Scope. Each scope must inherit from abstract class `TwitchScope` or other **context scopes**. Context scopes (Global, Channel, User, UserState - ContextScope) give you access to listener helper functions (e.g. `onUserJoin` or `onRoomState`) relevant for given scope.
 ### Class definition
 ```kotlin
 class HelloScope(
