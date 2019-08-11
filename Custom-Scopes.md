@@ -15,11 +15,11 @@ By inheriting from `GlobalContextScope` we gain access to all listener helper fu
 ```kotlin
 override fun getTwitchFlow(): Flow<TwitchMessage> {
    return super.getTwitchFlow()
-     .filter { it.rawMessage.text == "Hello" }
+       .filter { it is TextMessage && it.message == "Hello" }
 }
 ```
 We can override two `TwitchScope` methods (`sendRaw`, `getTwitchFlow`). By overriding `sendRaw` we can intercept all messages sent from inside the scope, alter them or even ignore them. By overriding `getTwitchFlow` we can intercept all messages sent to the scope by altering message flow from `super` or even returning entirely different flow.  
-In the example above we let through only messages with text "Hello".
+In the example above we let through only `TextMessage`s with text "Hello" which means that only relevant listener inside our scope would be `onMessage` and we would get only messages which text would be "Hello". We would still be able to initialize other listeners (eg. `onUserNotice`) but those listener would never receive any message.
 
 ### Builder function
 ```kotlin
