@@ -5,3 +5,4 @@
 - **[Filters](https://github.com/wooodenleg/TmiK/wiki/Filters)**
 - **[Custom scopes](https://github.com/wooodenleg/TmiK/wiki/Custom-Scopes)**
 - **[Container & Plugins](https://github.com/wooodenleg/TmiK/wiki/Container-and-Plugins)**
+- **[Command scope](https://github.com/wooodenleg/TmiK/wiki/Command-scope)**
