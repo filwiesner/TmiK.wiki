@@ -35,3 +35,18 @@ First one is `onReceive`:
   }
 }
 ```
+In this case we have just one command so writing this much code for it is not really pretty. That's why **TmiK** provides second and shorter syntax for listening to commands. Following code is identical to the previous one.
+```kotlin
+"help" receive {
+  sendMessage("Sorry, can't help you")
+}
+```
+Ofcourse we can mix these methods together if we need to
+```kotlin
+"help" {
+  onReceive { print("!help") }
+  "uptime" receive { print("!help uptime") }
+  "subs" receive { print("!help subs") }
+}
+```
+### Pattern matching
