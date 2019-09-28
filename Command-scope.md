@@ -25,7 +25,7 @@ As with rest of **TmiK** library, everything can be composed. Here we can declar
 ```
 This structure will give us 3 possible commands: `!help`, `!help uptime` and `!help subs`
 ### Listeners
-Ofcourse why would we make such structure if we couldn't listen and react to those commands. **TmiK** supports two ways how to listen to messages which match given command pattern.  
+Of course why would we make such structure if we couldn't listen and react to those commands. **TmiK** supports two ways how to listen to messages which match given command pattern.  
   
 First one is `onReceive`:
 ```kotlin
@@ -41,7 +41,7 @@ In this case we have just one command so writing this much code for it is not re
   sendMessage("Sorry, can't help you")
 }
 ```
-Ofcourse we can mix these methods together if we need to
+Of course we can mix these methods together if we need to
 ```kotlin
 "help" {
   onReceive { print("!help") }
