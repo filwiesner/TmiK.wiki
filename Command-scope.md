@@ -50,3 +50,22 @@ Of course we can mix these methods together if we need to
 }
 ```
 ### Pattern matching
+Commands re not just predefined words we listen to, they have also parameters. Sometimes we want them, sometimes they are optional. Other times we don't know how many parameters does user apply or we want certain amount of options. Let's try to address all of these problems.
+
+> Every parameter is seperated using space. So `{parameter name}` is actually path consisting of two words which are `{parameter` and `name}`
+
+#### Path
+Most likely every command has it's name or abbreviation. These required parts of message/command are called `path`. You can see plenty of examples in the **Structure** part of this text.
+
+#### Required parameters
+Required parameters are used when we need user to give us some piece of information. They are defined using `{}` parentheses with a name inside them.  
+Hello World example would look something like this:
+```kotlin
+// Let's assume we are in context of CommandScope and the command mark is '!'. 
+// (will be same every time unless stated otherwise)
+
+"hello {world}" receive { parameters ->
+  sendMessage("Hello ${parameters["world"]}")
+}
+```
+So on writing "!hello bot" it would reply "Hello bot"
