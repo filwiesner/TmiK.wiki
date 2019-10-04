@@ -68,4 +68,9 @@ Hello World example would look something like this:
   sendMessage("Hello ${parameters["world"]}")
 }
 ```
-So on writing "!hello bot" it would reply "Hello bot"
+So on writing "!hello bot" it would reply "Hello bot".  
+
+> Bear in mind that commands are not exclusive. When having two commands `"hello {world}"` and `"hello {developer}"` and receiving message, both command listeners would trigger.
+
+#### Optional patterns
+When we don't *need* user to give us some information, we use optional parameters defined with `[]` parentheses.
