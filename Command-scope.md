@@ -1,3 +1,4 @@
+> Only available in pre-release version 0.1.0-exp1 and higher
 ### Intro
 **TmiK** provides Command scope which helps with structuring command patterns. You can initialize it using `commands()` function with command mark as `char` parameter.
 ```kotlin
