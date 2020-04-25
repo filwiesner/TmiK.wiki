@@ -9,7 +9,7 @@ TmiK uses DSL (Domain Specific Language) to make creating hierarchy of listeners
 ### Builder
 The `MainScope` can be constructed via this builder function
 ```kotlin
-tmi(token = "oauth:f00-8ar", username = "BotTob", secure = true, context = Dispatchers.OI) { //MainScope }
+tmi(token = "oauth:f00-8ar", username = "BotTob", secure = true, context = Dispatchers.IO) { //MainScope }
 ```
 **token** *(requiered)* - this token identifies user that will be used to connect to Twitch IRC. You can get your token [here](https://twitchapps.com/tmi/)  
 **username** *(optional - defaults to `"blank"`)* - In [documentation]() described as *"...your Twitch username (login name) in lowercase"* but it does not matter which username you will use (except one case) so this is **optional** parameter.  
