@@ -34,7 +34,7 @@ Inside `UserScope` you will only get messages that have something to do with thi
 ```kotlin
 filter { 
   // Basic implementation of ChannelScope that will let through only messages from channel "mine"
-  withPredicate { it.rawMessage.channel == "mine" }
+  withPredicate { it.rawMessage.channel == "#mine" }
   
   // Place for listeners or other scopes
 }
